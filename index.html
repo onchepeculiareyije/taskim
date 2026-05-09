@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Taskim — Manage Smarter. Deliver Faster.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Taskim<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#" class="btn-ghost">Log in</a>
+        <a href="#" class="btn-primary">Start Free</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" class="btn-primary">Start Free</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge reveal">
+      <span class="badge-dot"></span> AI-Powered Project Management
+    </div>
+    <h1 class="hero-title reveal">
+      Manage Smarter.<br/><span class="gradient-text">Deliver Faster.</span>
+    </h1>
+    <p class="hero-sub reveal">
+      Taskim combines powerful project management with AI assistance — so your team spends less time tracking and more time building.
+    </p>
+    <div class="hero-cta reveal">
+      <a href="#" class="btn-primary btn-lg">Get Started Free</a>
+      <a href="#how" class="btn-outline btn-lg">See How It Works</a>
+    </div>
+    <div class="hero-note reveal">No credit card required · Free 14-day trial</div>
+
+    <!-- Dashboard Mockup -->
+    <div class="mockup-wrapper reveal">
+      <div class="mockup-bar">
+        <span class="dot-red"></span>
+        <span class="dot-yellow"></span>
+        <span class="dot-green"></span>
+        <span class="mockup-url">app.taskim.io/dashboard</span>
+      </div>
+      <div class="mockup-body">
+        <!-- Sidebar -->
+        <div class="mock-sidebar">
+          <div class="mock-logo">Taskim<span>.</span></div>
+          <div class="mock-nav-item active">📊 Dashboard</div>
+          <div class="mock-nav-item">📁 Projects</div>
+          <div class="mock-nav-item">✅ Tasks</div>
+          <div class="mock-nav-item">🤖 AI Assistant</div>
+          <div class="mock-nav-item">👥 Team</div>
+          <div class="mock-nav-item">📈 Reports</div>
+        </div>
+        <!-- Main content -->
+        <div class="mock-main">
+          <div class="mock-topbar">
+            <div class="mock-greeting">Good morning, Alex 👋</div>
+            <div class="mock-actions">
+              <div class="mock-btn">+ New Task</div>
+              <div class="mock-avatar">A</div>
+            </div>
+          </div>
+          <!-- Stats row -->
+          <div class="mock-stats">
+            <div class="mock-stat blue">
+              <div class="stat-num">24</div>
+              <div class="stat-label">Active Tasks</div>
+            </div>
+            <div class="mock-stat green">
+              <div class="stat-num">8</div>
+              <div class="stat-label">Completed</div>
+            </div>
+            <div class="mock-stat orange">
+              <div class="stat-num">3</div>
+              <div class="stat-label">Overdue</div>
+            </div>
+            <div class="mock-stat purple">
+              <div class="stat-num">92%</div>
+              <div class="stat-label">On Track</div>
+            </div>
+          </div>
+          <!-- Task list -->
+          <div class="mock-tasks-label">Recent Tasks</div>
+          <div class="mock-tasks">
+            <div class="mock-task">
+              <div class="task-check done"></div>
+              <div class="task-text done-text">Design homepage wireframe</div>
+              <div class="task-tag design">Design</div>
+            </div>
+            <div class="mock-task">
+              <div class="task-check"></div>
+              <div class="task-text">Build API endpoints</div>
+              <div class="task-tag dev">Dev</div>
+            </div>
+            <div class="mock-task">
+              <div class="task-check"></div>
+              <div class="task-text">Write onboarding copy</div>
+              <div class="task-tag content">Content</div>
+            </div>
+            <div class="mock-task">
+              <div class="task-check"></div>
+              <div class="task-text">Review Q3 roadmap with AI</div>
+              <div class="task-tag ai">AI Task</div>
+            </div>
+          </div>
+          <!-- AI chip -->
+          <div class="mock-ai-chip">
+            🤖 AI Suggestion: Move "API endpoints" to Sprint 4 based on team velocity
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos">
+    <div class="container">
+      <p class="logos-label">Trusted by teams at</p>
+      <div class="logos-row">
+        <span>Notion</span><span>Linear</span><span>Vercel</span><span>Stripe</span><span>Figma</span><span>Shopify</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label reveal">Features</div>
+      <h2 class="section-title reveal">Everything your team needs.<br/>Nothing it doesn't.</h2>
+      <div class="features-grid">
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Task Assistant</h3>
+          <p>Let AI prioritize your backlog, suggest sprint plans, and flag blockers before they slow your team down.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">📋</div>
+          <h3>Smart Kanban Boards</h3>
+          <p>Drag-and-drop boards that auto-update deadlines and notify your team in real time when things shift.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">📊</div>
+          <h3>Progress Analytics</h3>
+          <p>Visual dashboards that show exactly where your projects stand — velocity, burndown, and delivery predictions.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">👥</div>
+          <h3>Team Collaboration</h3>
+          <p>Comment threads, @mentions, file attachments, and role-based access — all in one place.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">🔔</div>
+          <h3>Smart Notifications</h3>
+          <p>Get alerts that matter. AI filters noise and only notifies you when your input is genuinely needed.</p>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-icon">🔗</div>
+          <h3>1-Click Integrations</h3>
+          <p>Connect Slack, GitHub, Figma, Google Drive and 50+ tools without writing a single line of code.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="container">
+      <div class="section-label reveal">How it works</div>
+      <h2 class="section-title reveal">From chaos to clarity in 3 steps.</h2>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Create your workspace</h3>
+            <p>Set up your team, invite members, and connect your tools in under 5 minutes. No complex setup.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Add tasks, let AI organize</h3>
+            <p>Dump in your tasks. Taskim's AI automatically categorizes, prioritizes, and assigns them based on your team's workload.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Track, ship, repeat</h3>
+            <p>Monitor progress with live dashboards. Hit deadlines. Let AI catch problems before they become emergencies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-label reveal">Pricing</div>
+      <h2 class="section-title reveal">Simple pricing. No surprises.</h2>
+
+      <!-- Toggle -->
+      <div class="price-toggle reveal">
+        <span id="toggleMonthly" class="toggle-label active">Monthly</span>
+        <div class="toggle-switch" id="toggleSwitch">
+          <div class="toggle-thumb" id="toggleThumb"></div>
+        </div>
+        <span id="toggleYearly" class="toggle-label">Yearly <span class="save-badge">Save 20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="price-card reveal">
+          <div class="plan-name">Starter</div>
+          <div class="plan-price">
+            <span class="currency">$</span>
+            <span class="amount" id="starterPrice">0</span>
+            <span class="period">/mo</span>
+          </div>
+          <div class="plan-desc">Perfect for solo freelancers and small projects.</div>
+          <ul class="plan-features">
+            <li>✅ Up to 3 projects</li>
+            <li>✅ 10 tasks per project</li>
+            <li>✅ Basic AI suggestions</li>
+            <li>✅ 1 team member</li>
+            <li>❌ Analytics dashboard</li>
+            <li>❌ Priority support</li>
+          </ul>
+          <a href="#" class="btn-outline plan-btn">Get Started Free</a>
+        </div>
+
+        <div class="price-card featured reveal">
+          <div class="popular-badge">Most Popular</div>
+          <div class="plan-name">Pro</div>
+          <div class="plan-price">
+            <span class="currency">$</span>
+            <span class="amount" id="proPrice">29</span>
+            <span class="period">/mo</span>
+          </div>
+          <div class="plan-desc">For growing teams that need full AI power.</div>
+          <ul class="plan-features">
+            <li>✅ Unlimited projects</li>
+            <li>✅ Unlimited tasks</li>
+            <li>✅ Full AI assistant</li>
+            <li>✅ Up to 10 members</li>
+            <li>✅ Analytics dashboard</li>
+            <li>❌ Priority support</li>
+          </ul>
+          <a href="#" class="btn-primary plan-btn">Start 14-Day Trial</a>
+        </div>
+
+        <div class="price-card reveal">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-price">
+            <span class="currency">$</span>
+            <span class="amount" id="enterprisePrice">99</span>
+            <span class="period">/mo</span>
+          </div>
+          <div class="plan-desc">For large teams with advanced needs and SLA.</div>
+          <ul class="plan-features">
+            <li>✅ Everything in Pro</li>
+            <li>✅ Unlimited members</li>
+            <li>✅ Advanced AI models</li>
+            <li>✅ Custom integrations</li>
+            <li>✅ Analytics + exports</li>
+            <li>✅ Priority 24/7 support</li>
+          </ul>
+          <a href="#" class="btn-outline plan-btn">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container faq-inner">
+      <div class="section-label reveal">FAQ</div>
+      <h2 class="section-title reveal">Questions answered.</h2>
+      <div class="faq-list">
+
+        <div class="faq-item reveal">
+          <button class="faq-q">Is Taskim really free to start? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Yes. The Starter plan is completely free — no credit card needed. You can upgrade anytime when your team grows.</div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">How does the AI assistant work? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Taskim's AI analyzes your team's work patterns, deadlines, and capacity to suggest task priorities, flag risks, and auto-schedule sprints so you're always working on what matters most.</div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">Can I migrate from another project tool? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Absolutely. We support one-click import from Trello, Asana, Jira, and Notion. Your data moves over in minutes.</div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">Is my data secure? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Yes. All data is encrypted at rest and in transit. We're SOC 2 Type II compliant and never share your data with third parties.</div>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q">Can I cancel anytime? <span class="faq-icon">+</span></button>
+          <div class="faq-a">Yes. Cancel anytime — no penalties, no questions. Your data remains accessible for 30 days after cancellation.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-title reveal">Ready to ship faster?</h2>
+      <p class="cta-sub reveal">Join 12,000+ teams already using Taskim to manage projects with AI.</p>
+      <a href="#" class="btn-primary btn-lg reveal">Get Started Free — No Card Needed</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo">Taskim<span class="dot">.</span></div>
+        <p>AI-powered project management for modern teams.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-heading">Product</div>
+          <a href="#">Features</a>
+          <a href="#">Pricing</a>
+          <a href="#">Changelog</a>
+          <a href="#">Roadmap</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-heading">Company</div>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-heading">Legal</div>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Security</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Taskim Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
